@@ -1,0 +1,8 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/5941ca4dd60b5c0c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/5941ca4dd60b5c0c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/nMbkDk7v/Toonworld4all-Spongebob-Squarepants-S10-E07-Unreal-Estate-Code-Yellow-10-1080p-HEVC-10bit-HS-WEB-DL.jpg
